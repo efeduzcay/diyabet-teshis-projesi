@@ -16,7 +16,7 @@ Makine öğrenimi teknikleri kullanılarak diyabet teşhisi yapmayı amaçlayan 
 | `6_decision_tree.png` | Karar ağacı görselleştirmesi |
 | `7_feature_importance.png` | Özellik önem sıralaması |
 
-## 🤖 Kullanılan Modeller
+## Kullanılan Modeller
 
 - Logistic Regression
 - Random Forest
@@ -24,7 +24,7 @@ Makine öğrenimi teknikleri kullanılarak diyabet teşhisi yapmayı amaçlayan 
 - K-Nearest Neighbors (KNN)
 - Support Vector Machine (SVM)
 
-## 🛠️ Kurulum
+## Kurulum
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn
